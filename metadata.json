@@ -1,0 +1,10 @@
+{
+  "name": "Remix: ValidatorAI: Invoice \u0026 LPO Guardian",
+  "description": "An AI-powered document auditor that validates invoices against LPOs and timesheets using multi-modal OCR.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "AI Analysis",
+    "Document OCR",
+    "Financial Auditing"
+  ]
+}
